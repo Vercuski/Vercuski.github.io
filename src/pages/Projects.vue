@@ -24,8 +24,6 @@
 <script lang="ts" setup>
 import { usePageMeta } from '../composables/usePageMeta'
 
-import messagingIcon from '../assets/icons/messagingicon.webp'
-import microserviceIcon from '../assets/icons/microservice-icon.webp'
 import onionIcon from '../assets/icons/onion-arch-icon.png'
 import dockerIcon from '../assets/icons/docker-icon.webp'
 import verticalSliceIcon from '../assets/icons/vertical-slice-icon.png'
@@ -33,7 +31,7 @@ import type { Project } from '../types/project'
 
 usePageMeta({
   title: 'Projects | Scott Vercuski',
-  description: 'A selection of software architecture and backend project templates by Scott Vercuski, including Vertical Slice + Clean Architecture, Onion Architecture, Microservice Architecture, messaging, and Docker Compose scripts.',
+  description: 'A selection of software architecture and backend project templates by Scott Vercuski, including Vertical Slice + Clean Architecture, Onion Architecture, and Docker Compose scripts.',
 })
 
 /**
@@ -42,24 +40,6 @@ usePageMeta({
  * the layout, and the grid above wraps automatically as the list grows.
  */
 const projects: Project[] = [
-  {
-    repoName: 'Messaging.Template',
-    icon: messagingIcon,
-    iconAlt: 'Messaging.Template icon',
-    description: 'A lightweight message-contract template for decoupling producers and consumers in event-driven systems — shared message shapes defined up front so services can evolve independently without breaking downstream consumers.',
-    framework: '.NET 10',
-    language: 'C#',
-    githubUrl: 'https://github.com/Vercuski/MESSAGING.Template',
-  },
-  {
-    repoName: 'MicroserviceArch.Template',
-    icon: microserviceIcon,
-    iconAlt: 'MicroserviceArch.Template icon',
-    description: 'A starting point for service boundaries done right — independent deployability, per-service data ownership, and clean inter-service contracts, the patterns that keep a microservice architecture from becoming a distributed monolith.',
-    framework: '.NET 10',
-    language: 'C#',
-    githubUrl: 'https://github.com/Vercuski/MICROSERVICEARCH.Template',
-  },
   {
     repoName: 'OnionArch.Template',
     icon: onionIcon,
