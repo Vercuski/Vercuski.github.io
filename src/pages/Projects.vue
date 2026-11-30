@@ -26,7 +26,7 @@ import { usePageMeta } from '../composables/usePageMeta'
 
 import messagingIcon from '../assets/icons/messagingicon.webp'
 import microserviceIcon from '../assets/icons/microservice-icon.webp'
-import onionIcon from '../assets/icons/onion-architecture-icon.webp'
+import onionIcon from '../assets/icons/onion-arch-icon.png'
 import dockerIcon from '../assets/icons/docker-icon.webp'
 import verticalSliceIcon from '../assets/icons/vertical-slice-icon.png'
 import type { Project } from '../types/project'
