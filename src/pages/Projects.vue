@@ -68,6 +68,7 @@ const projects: Project[] = [
     framework: '.NET 10',
     language: 'C#',
     githubUrl: 'https://github.com/Vercuski/ONIONARCH.Template',
+    nugetUrl: 'https://www.nuget.org/packages/Vercuski.OnionArch.Templates/',
   },
   {
     repoName: 'Vertical_Slice-Clean_Architecture.Template',
