@@ -77,6 +77,7 @@ const projects: Project[] = [
     framework: '.NET 10',
     language: 'C#',
     githubUrl: 'https://github.com/Vercuski/Vertical_Slice-Clean_Architecture.Template',
+    nugetUrl: 'https://www.nuget.org/packages/Vercuski.Vertical_Slice-Clean_Architecture.Templates',
   },
   {
     repoName: 'Docker-Scripts',

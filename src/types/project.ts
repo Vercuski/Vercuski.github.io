@@ -21,4 +21,6 @@ export interface Project {
   language: string
   /** Link to the repository on GitHub. */
   githubUrl: string
+  /** Optional link to the published package on NuGet. */
+  nugetUrl?: string
 }

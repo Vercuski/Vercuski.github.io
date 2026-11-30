@@ -35,26 +35,44 @@
 
     <v-card-item class="d-flex align-center justify-space-between py-2">
       <span class="text-caption text-medium-emphasis">View source</span>
-      <a
-        :href="project.githubUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="github-link d-flex align-center"
-        :aria-label="`View ${project.repoName} on GitHub`"
-      >
-        <img
-          :src="githubMark"
-          :alt="`View ${project.repoName} on GitHub`"
-          width="26"
-          height="26"
-        />
-      </a>
+      <div class="d-flex align-center" style="gap: 12px">
+        <a
+          v-if="project.nugetUrl"
+          :href="project.nugetUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-link d-flex align-center"
+          :aria-label="`View ${project.repoName} on NuGet`"
+        >
+          <img
+            :src="nugetIcon"
+            :alt="`View ${project.repoName} on NuGet`"
+            width="26"
+            height="26"
+          />
+        </a>
+        <a
+          :href="project.githubUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-link d-flex align-center"
+          :aria-label="`View ${project.repoName} on GitHub`"
+        >
+          <img
+            :src="githubMark"
+            :alt="`View ${project.repoName} on GitHub`"
+            width="26"
+            height="26"
+          />
+        </a>
+      </div>
     </v-card-item>
   </v-card>
 </template>
 
 <script lang="ts" setup>
 import githubMark from '../assets/icons/github-mark.png'
+import nugetIcon from '../assets/icons/nuget-icon.svg'
 import type { Project } from '../types/project'
 
 // A project's card on the Projects page: icon and name, description with
@@ -75,11 +93,11 @@ defineProps<{
   transform: translateY(-4px);
 }
 
-.github-link {
+.project-link {
   transition: transform 0.15s ease;
 }
 
-.github-link:hover {
+.project-link:hover {
   transform: scale(1.12);
 }
 </style>
