@@ -62,6 +62,12 @@ export const topics: Topic[] = [
         summary: 'Common software architecture styles, from monoliths and layers to microservices, event-driven and serverless: how each is shaped, when it fits, and what it costs.',
         children: architectureStyles(),
       },
+      {
+        slug: 'software-architecture/system-quality-attributes',
+        title: 'System Quality Attributes',
+        summary: "A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA).",
+        documentation: 'List of System Quality Attributes',
+      },
     ],
   },
   {
