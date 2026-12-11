@@ -1,0 +1,1009 @@
+<!DOCTYPE html><html lang="en"><head>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="anonymous">
+  <link rel="preload" as="style" onload="this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&amp;display=swap">
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-423SL0YDHG"></script>
+    <script src="/gtag-init.js"></script>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">    
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Scott Vercuski">
+    <!-- Fallbacks for any page that doesn't set its own; keep the
+         description and title in step with the homepage's (src/pages/index.vue). -->
+    <meta name="description" content="A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA).">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Scott Vercuski">
+    <meta name="google-site-verification" content="ZHe0GpV-ugL5aqoWWPA-TtJK4-8xT49Vkgx4UzQVkj0">
+    <meta property="og:site_name" content="Scott Vercuski">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_US">
+    <!-- og:image, twitter:card and twitter:image are set per page in App.vue. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of System Quality Attributes | Scott Vercuski</title>
+  <script type="module" crossorigin="" src="/assets/app-DWriLx75.js"></script>
+  <link rel="stylesheet" crossorigin="" href="/assets/app-M6pJ4Q0e.css">
+<link rel="modulepreload" crossorigin="" href="/assets/DocumentationBrowser-4HhhLItU.js"><link rel="stylesheet" href="/assets/DocumentationBrowser-C1m49K0E.css"><style id="vuetify-theme-stylesheet">:root {
+      --v-theme-background: 245,245,245;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 255,255,255;
+      --v-theme-surface-bright-overlay-multiplier: 1;
+      --v-theme-surface-light: 238,238,238;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 105,102,219;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 31,85,146;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 102,98,122;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 0,0,0;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--light {
+      color-scheme: normal;
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 255,255,255;
+      --v-theme-surface-bright-overlay-multiplier: 1;
+      --v-theme-surface-light: 238,238,238;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 24,103,192;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 31,85,146;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 72,169,166;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--dark {
+      color-scheme: dark;
+      --v-theme-background: 18,18,18;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 33,33,33;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 204,191,214;
+      --v-theme-surface-bright-overlay-multiplier: 2;
+      --v-theme-surface-light: 66,66,66;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 163,163,163;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 66,66,66;
+      --v-theme-primary: 33,150,243;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 39,124,193;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 84,182,178;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 72,169,166;
+      --v-theme-secondary-darken-1-overlay-multiplier: 2;
+      --v-theme-error: 207,102,121;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 2;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 2;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 2;
+      --v-theme-on-background: 255,255,255;
+      --v-theme-on-surface: 255,255,255;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 255,255,255;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 255, 255, 255;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 1;
+      --v-medium-emphasis-opacity: 0.7;
+      --v-disabled-opacity: 0.5;
+      --v-idle-opacity: 0.1;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.16;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 52, 52, 52;
+      --v-theme-on-code: 204, 204, 204;
+    }
+    .v-theme--scottLight {
+      color-scheme: normal;
+      --v-theme-background: 245,245,245;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 255,255,255;
+      --v-theme-surface-bright-overlay-multiplier: 1;
+      --v-theme-surface-light: 238,238,238;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 105,102,219;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 31,85,146;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 102,98,122;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 0,0,0;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .bg-background {
+      --v-theme-overlay-multiplier: var(--v-theme-background-overlay-multiplier);
+      background-color: rgb(var(--v-theme-background)) !important;
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .bg-surface {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface)) !important;
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .bg-surface-bright {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-bright-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-bright)) !important;
+      color: rgb(var(--v-theme-on-surface-bright)) !important;
+    }
+    .bg-surface-light {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-light-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-light)) !important;
+      color: rgb(var(--v-theme-on-surface-light)) !important;
+    }
+    .bg-surface-variant {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-variant-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-variant)) !important;
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .bg-primary {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary)) !important;
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .bg-primary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .bg-secondary {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary)) !important;
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .bg-secondary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .bg-error {
+      --v-theme-overlay-multiplier: var(--v-theme-error-overlay-multiplier);
+      background-color: rgb(var(--v-theme-error)) !important;
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .bg-info {
+      --v-theme-overlay-multiplier: var(--v-theme-info-overlay-multiplier);
+      background-color: rgb(var(--v-theme-info)) !important;
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .bg-success {
+      --v-theme-overlay-multiplier: var(--v-theme-success-overlay-multiplier);
+      background-color: rgb(var(--v-theme-success)) !important;
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .bg-warning {
+      --v-theme-overlay-multiplier: var(--v-theme-warning-overlay-multiplier);
+      background-color: rgb(var(--v-theme-warning)) !important;
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+    .text-background {
+      color: rgb(var(--v-theme-background)) !important;
+    }
+    .border-background {
+      --v-border-color: var(--v-theme-background);
+    }
+    .text-surface {
+      color: rgb(var(--v-theme-surface)) !important;
+    }
+    .border-surface {
+      --v-border-color: var(--v-theme-surface);
+    }
+    .text-surface-bright {
+      color: rgb(var(--v-theme-surface-bright)) !important;
+    }
+    .border-surface-bright {
+      --v-border-color: var(--v-theme-surface-bright);
+    }
+    .text-surface-light {
+      color: rgb(var(--v-theme-surface-light)) !important;
+    }
+    .border-surface-light {
+      --v-border-color: var(--v-theme-surface-light);
+    }
+    .text-surface-variant {
+      color: rgb(var(--v-theme-surface-variant)) !important;
+    }
+    .border-surface-variant {
+      --v-border-color: var(--v-theme-surface-variant);
+    }
+    .on-surface-variant {
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .text-primary {
+      color: rgb(var(--v-theme-primary)) !important;
+    }
+    .border-primary {
+      --v-border-color: var(--v-theme-primary);
+    }
+    .text-primary-darken-1 {
+      color: rgb(var(--v-theme-primary-darken-1)) !important;
+    }
+    .border-primary-darken-1 {
+      --v-border-color: var(--v-theme-primary-darken-1);
+    }
+    .text-secondary {
+      color: rgb(var(--v-theme-secondary)) !important;
+    }
+    .border-secondary {
+      --v-border-color: var(--v-theme-secondary);
+    }
+    .text-secondary-darken-1 {
+      color: rgb(var(--v-theme-secondary-darken-1)) !important;
+    }
+    .border-secondary-darken-1 {
+      --v-border-color: var(--v-theme-secondary-darken-1);
+    }
+    .text-error {
+      color: rgb(var(--v-theme-error)) !important;
+    }
+    .border-error {
+      --v-border-color: var(--v-theme-error);
+    }
+    .text-info {
+      color: rgb(var(--v-theme-info)) !important;
+    }
+    .border-info {
+      --v-border-color: var(--v-theme-info);
+    }
+    .text-success {
+      color: rgb(var(--v-theme-success)) !important;
+    }
+    .border-success {
+      --v-border-color: var(--v-theme-success);
+    }
+    .text-warning {
+      color: rgb(var(--v-theme-warning)) !important;
+    }
+    .border-warning {
+      --v-border-color: var(--v-theme-warning);
+    }
+    .on-background {
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .on-surface {
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .on-surface-bright {
+      color: rgb(var(--v-theme-on-surface-bright)) !important;
+    }
+    .on-surface-light {
+      color: rgb(var(--v-theme-on-surface-light)) !important;
+    }
+    .on-primary {
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .on-primary-darken-1 {
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .on-secondary {
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .on-secondary-darken-1 {
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .on-error {
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .on-info {
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .on-success {
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .on-warning {
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+</style><link rel="canonical" href="https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/"><meta property="og:url" content="https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/"><meta property="og:image" content="https://scott.vercuski.com/images/og/default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Scott Vercuski, Software &amp; Solution Architect: architecture guides, documentation templates, and design patterns."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://scott.vercuski.com/images/og/default.png"><meta name="twitter:image:alt" content="Scott Vercuski, Software &amp; Solution Architect: architecture guides, documentation templates, and design patterns."><meta property="og:title" content="List of System Quality Attributes | Scott Vercuski"><meta property="og:description" content="A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA)."><meta name="twitter:title" content="List of System Quality Attributes | Scott Vercuski"><meta name="twitter:description" content="A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA)."><script type="application/ld+json" data-hid="c62b1fa">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://scott.vercuski.com/"},{"@type":"ListItem","position":2,"name":"Topics","item":"https://scott.vercuski.com/topics/"},{"@type":"ListItem","position":3,"name":"Software Architecture","item":"https://scott.vercuski.com/topics/software-architecture/"},{"@type":"ListItem","position":4,"name":"System Quality Attributes","item":"https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/"}]}</script><meta property="article:modified_time" content="2026-12-10"><meta property="article:author" content="https://scott.vercuski.com/"><script type="application/ld+json" data-hid="428f341">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/#article","headline":"List of System Quality Attributes","description":"A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA).","url":"https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/","mainEntityOfPage":"https://scott.vercuski.com/topics/software-architecture/system-quality-attributes/","inLanguage":"en","dateModified":"2026-12-10","author":{"@type":"Person","@id":"https://scott.vercuski.com/#person","name":"Scott Vercuski","url":"https://scott.vercuski.com/"},"publisher":{"@type":"Person","@id":"https://scott.vercuski.com/#person","name":"Scott Vercuski","url":"https://scott.vercuski.com/"},"isPartOf":{"@id":"https://scott.vercuski.com/#website"}}</script></head>
+
+<body>
+    <div id="app" data-server-rendered="true"><div class="v-application v-theme--scottLight v-layout v-layout--full-height v-locale--is-ltr" style="" id="app"><div class="v-application__wrap"><!--[--><!--[--><a href="#main-content" class="skiplink">Skip to content</a><header class="d-flex align-center justify-end header px-3"><nav aria-label="Main"><ul class="navlinks d-none d-md-flex align-center"><!--[--><li><a href="/" class="headerrouterlink my-5 mx-5">HOME</a></li><li><a href="/about/" class="headerrouterlink my-5 mx-5">ABOUT</a></li><li><a href="/projects/" class="headerrouterlink my-5 mx-5">PROJECTS</a></li><li><a href="/skills/" class="headerrouterlink my-5 mx-5">SKILLS</a></li><li><a href="/topics/" class="router-link-active headerrouterlink my-5 mx-5">TOPICS</a></li><li><a href="/contact/" class="headerrouterlink my-5 mx-5">CONTACT</a></li><!--]--></ul><!--[--><!--[--><button type="button" class="v-btn v-btn--icon v-theme--scottLight text-white v-btn--density-default v-btn--size-default v-btn--variant-text d-md-none" style="" aria-haspopup="menu" aria-expanded="false" aria-owns="v-menu-0" aria-label="Open menu"><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z"></path></svg></i></span><!----><!----></button><!--]--><!----><!--]--></nav></header><main class="v-main main" style="--v-layout-left:0px;--v-layout-right:0px;--v-layout-top:0px;--v-layout-bottom:32px;transition:none !important;" id="main-content" tabindex="-1"><!--[--><div class="topicslayout" data-v-c737f2e3=""><nav class="topicsnav" data-v-c737f2e3=""><div class="text-overline font-weight-bold px-4 pt-4" data-v-c737f2e3="">Topics</div><div class="v-list v-list--nav v-theme--scottLight bg-transparent v-list--density-comfortable v-list--one-line" style="" tabindex="0" role="listbox" data-v-c737f2e3=""><!--[--><!--[--><div class="v-list-group" style="" data-v-c737f2e3=""><!--[--><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text v-list-group__header" style="" href="/topics/solution-architecture/" tabindex="-2" id="v-list-group--id-solution-architecture"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Solution Architecture</div><!----><!----></div><div class="v-list-item__append"><!--[--><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="comfortable"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg></i><!----><!--]--><div class="v-list-item__spacer"></div></div></a><!--]--><!--]--><!--]--><div class="v-list-group__items" role="group" aria-labelledby="v-list-group--id-solution-architecture" style="display:none;"><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/solution-architecture/design-checklist/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Design Checklist</div><!----><!----></div><!----></a><div class="v-list-group" style=""><!--[--><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text v-list-group__header" style="" href="/topics/solution-architecture/documentation-and-example/" tabindex="-2" id="v-list-group--id-solution-architecture/documentation-and-example"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Documentation and Example</div><!----><!----></div><div class="v-list-item__append"><!--[--><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="comfortable"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg></i><!----><!--]--><div class="v-list-item__spacer"></div></div></a><!--]--><!--]--><!--]--><div class="v-list-group__items" role="group" aria-labelledby="v-list-group--id-solution-architecture/documentation-and-example" style="display:none;"><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/solution-architecture/documentation-and-example/example/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Example</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/solution-architecture/documentation-and-example/templates/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Templates</div><!----><!----></div><!----></a><!--]--><!--]--></div></div><!--]--><!--]--></div></div><div class="v-list-group v-list-group--open" style="" data-v-c737f2e3=""><!--[--><!--[--><!--[--><a class="v-list-item v-list-item--active v-list-item--link v-list-item--nav v-theme--scottLight text-primary v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text v-list-group__header" style="" href="/topics/software-architecture/" tabindex="-2" id="v-list-group--id-software-architecture"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Software Architecture</div><!----><!----></div><div class="v-list-item__append"><!--[--><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="comfortable"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg></i><!----><!--]--><div class="v-list-item__spacer"></div></div></a><!--]--><!--]--><!--]--><div class="v-list-group__items" role="group" aria-labelledby="v-list-group--id-software-architecture"><!--[--><!--[--><div class="v-list-group" style=""><!--[--><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text v-list-group__header" style="" href="/topics/software-architecture/architecture-styles/" tabindex="-2" id="v-list-group--id-software-architecture/architecture-styles"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Architecture Styles</div><!----><!----></div><div class="v-list-item__append"><!--[--><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="comfortable"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg></i><!----><!--]--><div class="v-list-item__spacer"></div></div></a><!--]--><!--]--><!--]--><div class="v-list-group__items" role="group" aria-labelledby="v-list-group--id-software-architecture/architecture-styles" style="display:none;"><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/monolithic/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Monolithic</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/client-server/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Client-Server</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/layered/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Layered (N-Tier)</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/modular-monolith/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Modular Monolith</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/microkernel/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Microkernel (Plug-In)</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/pipeline/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Pipeline (Pipes and Filters)</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/hexagonal/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Hexagonal</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/onion/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Onion</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/clean/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Clean</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/vertical-slice/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Vertical Slice</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/service-based/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Service-Based</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/service-oriented/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Service-Oriented (SOA)</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/microservices/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Microservices</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/event-driven/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Event-Driven</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/space-based/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Space-Based</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/serverless/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Serverless</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/peer-to-peer/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Peer-to-Peer</div><!----><!----></div><!----></a><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/architecture-styles/primary-replica/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Primary-Replica (Master-Worker)</div><!----><!----></div><!----></a><!--]--><!--]--></div></div><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-architecture/system-quality-attributes/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">System Quality Attributes</div><!----><!----></div><!----></a><!--]--><!--]--></div></div><div class="v-list-group" style="" data-v-c737f2e3=""><!--[--><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text v-list-group__header" style="" href="/topics/software-design-patterns/" tabindex="-2" id="v-list-group--id-software-design-patterns"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Software Design Patterns</div><!----><!----></div><div class="v-list-item__append"><!--[--><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="comfortable"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg></i><!----><!--]--><div class="v-list-item__spacer"></div></div></a><!--]--><!--]--><!--]--><div class="v-list-group__items" role="group" aria-labelledby="v-list-group--id-software-design-patterns" style="display:none;"><!--[--><!--[--><a class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-comfortable v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" href="/topics/software-design-patterns/patterns-and-anti-patterns/" tabindex="-2"><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">Patterns &amp; Anti-Patterns</div><!----><!----></div><!----></a><!--]--><!--]--></div></div><!--]--><!--]--></div></nav><div class="topicscontent pa-6" data-v-c737f2e3=""><div class="px-2" data-v-c737f2e3=""><h1 class="text-h5" style="font-weight:bold;">List of System Quality Attributes</h1><br><p>A-to-Z table of the system quality attributes ('ilities'), each with a one-line definition, plus the common subsets and acronyms (RASUI, FURPS, RASR, ACID, RAMS, CIA).</p><br><div class="docbrowser docbrowser--stacked" data-v-b1dd4007=""><nav class="doctree" aria-label="Documents" data-v-b1dd4007=""><div class="v-list v-list--nav v-theme--scottLight bg-transparent v-list--density-compact v-list--one-line" style="" tabindex="0" role="listbox" data-v-b1dd4007=""><!--[--><div class="v-list-item v-list-item--link v-list-item--nav v-theme--scottLight v-list-item--density-compact v-list-item--one-line v-list-item--rounded v-list-item--variant-text" style="" tabindex="-2" data-v-b1dd4007=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><div class="v-list-item__prepend"><!--[--><!----><i class="v-icon notranslate v-theme--scottLight v-icon--size-default" style="" aria-hidden="true" density="compact"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M5,20H19V18H5M19,9H15V3H9V9H5L12,16L19,9Z"></path></svg></i><!--]--><div class="v-list-item__spacer"></div></div><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title" style="">List of System Quality Attributes.md</div><!----><!----></div><!----></div><!--]--></div></nav><article class="docviewer" data-v-b1dd4007=""><!----><div class="markdownbody" data-v-b1dd4007=""><h2 id="quick-reference">Quick reference</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Attribute</th><th>Definition</th><th>How to enforce</th></tr></thead><tbody><tr><td>Accessibility</td><td>Usable by people with the widest range of abilities, including those using assistive technology</td><td>Follow WCAG 2.2 AA through a shared component library and design system; automated <a href="https://www.a11yproject.com/" target="_blank" rel="noopener noreferrer">a11y</a> checks (axe) in CI plus manual screen-reader testing</td></tr><tr><td>Accountability</td><td>Actions can be traced to the person or component responsible for them</td><td>Authenticate every caller and propagate identity across service calls; record actor and action in a tamper-evident audit log</td></tr><tr><td>Accuracy</td><td>Results are close to the true or expected values</td><td>Validate inputs at boundaries, use exact types (decimal for money); reconcile against reference data and golden datasets</td></tr><tr><td>Adaptability</td><td>Can be adjusted to new environments or requirements without major redesign</td><td>Ports-and-adapters / onion layering to isolate infrastructure; externalize environment specifics into configuration</td></tr><tr><td>Administrability</td><td>Ease with which administrators can configure, run and look after the system</td><td>Admin UI/API and runbooks for routine tasks; centralized configuration and infrastructure as code</td></tr><tr><td>Affordability</td><td>Total cost to build, run and own stays within what the business can bear</td><td>Cost budgets and tagging per environment with alerts; FinOps reviews, right-sizing, prefer managed services over custom builds</td></tr><tr><td>Agility</td><td>Responds quickly to change; a composite (see Common subsets)</td><td>Small independently deployable units, CI/CD and high automated test coverage; enforce via the component attributes (see Common subsets)</td></tr><tr><td>Analyzability</td><td>Ease of diagnosing deficiencies or causes of failure, and finding what to change</td><td>Structured logging with correlation IDs and meaningful error codes; static analysis and up-to-date dependency graphs</td></tr><tr><td>Auditability</td><td>Activity is recorded so it can be independently reviewed and verified</td><td>Append-only, immutable audit trail (audit tables or event sourcing) with actor and timestamp; retention policy and periodic audit review</td></tr><tr><td>Autonomy</td><td>Operates and makes decisions without depending on other systems or human intervention</td><td>Each service owns its data, communicates asynchronously, caches what it needs; avoid synchronous runtime dependencies across bounded contexts</td></tr><tr><td>Availability</td><td>Proportion of time the system is up and able to serve requests</td><td>Redundant instances across zones, health checks with load-balancer failover, no single points of failure; track <a href="https://en.wikipedia.org/wiki/Service-level_objective" target="_blank" rel="noopener noreferrer">SLOs</a> and error budgets</td></tr><tr><td>Compatibility</td><td>Coexists and works with other systems, versions, platforms or data formats</td><td>Versioned contracts, tolerant reader, backward-compatible schema changes; consumer-driven contract tests (Pact)</td></tr><tr><td>Composability</td><td>Components can be combined and recombined to build new capabilities</td><td>Small single-purpose components with stable, uniform contracts; API-first design</td></tr><tr><td>Confidentiality</td><td>Information is only disclosed to those authorized to see it</td><td><a href="https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security" target="_blank" rel="noopener noreferrer">TLS</a> in transit, encryption at rest, least-privilege authorization, secrets in a vault; data classification and access reviews</td></tr><tr><td>Configurability</td><td>Behavior can be changed through settings rather than code changes</td><td>Externalized configuration (options pattern, config service) and feature flags; validate configuration at startup</td></tr><tr><td>Convenience</td><td>Easy and low-effort for users to accomplish their goals</td><td>Sensible defaults and fewest steps for key journeys; usability tests and task-completion metrics</td></tr><tr><td>Correctness</td><td>Behaves according to its specification</td><td>Domain invariants enforced in the model, static typing; unit, integration and property-based tests, specification by example, code review</td></tr><tr><td>Credibility</td><td>Users trust the system and its outputs</td><td>Show data provenance and freshness, give consistent results; monitor accuracy and handle errors transparently</td></tr><tr><td>Customizability</td><td>Users or customers can tailor features or appearance to their needs</td><td>Plugin/extension points, tenant-level settings and theming; keep customizations out of core code</td></tr><tr><td>Debuggability</td><td>Ease of finding and fixing the cause of a defect</td><td>Correlation IDs, distributed tracing, symbols and reproducible builds; ability to replay requests in non-production</td></tr><tr><td>Degradability</td><td>Loses capability gradually (graceful degradation) rather than failing completely</td><td>Circuit breakers, fallbacks, bulkheads, feature toggles to shed non-essential features; chaos tests verify degraded modes</td></tr><tr><td>Determinability</td><td>System state and behavior can be determined or predicted from its inputs</td><td>Pure functions, immutable state and explicit state machines; deterministic tests that control time and randomness</td></tr><tr><td>Demonstrability</td><td>Its properties and correct behavior can be shown to stakeholders</td><td>Readable acceptance tests (<a href="https://en.wikipedia.org/wiki/Behavior-driven_development" target="_blank" rel="noopener noreferrer">BDD</a>), living documentation, seeded demo environments</td></tr><tr><td>Dependability</td><td>Can be justifiably trusted to deliver its service; a composite (see Common subsets)</td><td>Combine availability, reliability, safety, integrity and maintainability tactics (see Common subsets)</td></tr><tr><td>Deployability</td><td>Ease, frequency and low risk of releasing to an environment</td><td>CI/CD pipelines, immutable artifacts, blue-green/canary releases, feature flags, automated rollback; track <a href="https://dora.dev/guides/dora-metrics/" target="_blank" rel="noopener noreferrer">DORA</a> metrics</td></tr><tr><td>Discoverability</td><td>Users or clients can find features, services or APIs without outside help</td><td>Service catalog/registry, published OpenAPI/AsyncAPI docs, hypermedia links; consistent navigation and search in the UI</td></tr><tr><td>Distributability</td><td>Can be split across processes, machines or locations</td><td>Stateless services, externalized session state, partitionable data; no shared in-memory state</td></tr><tr><td>Durability</td><td>Once committed, data survives crashes and failures</td><td>Write-ahead logging, synchronous replication, flush on commit; backups proven by restore tests</td></tr><tr><td>Effectiveness</td><td>Lets users achieve their goals accurately and completely</td><td>Design from user goals (jobs-to-be-done); measure task success rates</td></tr><tr><td>Efficiency</td><td>Delivers its results with minimal use of resources (CPU, memory, I/O, cost)</td><td>Caching, batching, async I/O, right data structures and indexes; performance budgets and profiling/benchmarks in CI</td></tr><tr><td>Elasticity</td><td>Scales resources up and down automatically to match sudden changes in load</td><td>Stateless horizontal scaling with autoscaling policies (<a href="https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/" target="_blank" rel="noopener noreferrer">HPA</a>, serverless); load tests verify scale-out and scale-in timing</td></tr><tr><td>Evolvability</td><td>Design can change over time without rewrites as needs change</td><td>Modular boundaries, versioned APIs, evolutionary architecture guarded by fitness functions; ADRs record decisions</td></tr><tr><td>Extensibility</td><td>New functionality can be added with little change to existing code</td><td>Open/closed principle, strategy and plugin patterns, domain events for new subscribers; documented extension points</td></tr><tr><td>Failure transparency</td><td>Failures and recoveries are hidden from users and clients</td><td>Retries with idempotency, automatic failover, queue-based buffering; hide transient faults behind a stable API</td></tr><tr><td>Familiarity</td><td>Matches conventions and experience users already have</td><td>Follow platform conventions and an established design system; heuristic evaluation</td></tr><tr><td>Fault-tolerance</td><td>Continues to operate correctly when some components fail</td><td>Redundancy, retries with backoff, timeouts, circuit breakers, bulkheads, idempotent operations (<a href="https://www.pollydocs.org/" target="_blank" rel="noopener noreferrer">Polly</a>); chaos engineering</td></tr><tr><td>Fidelity</td><td>Faithfully reproduces or represents the thing it models</td><td>Precise data types and units, round-trip tests; validate the model against real-world data</td></tr><tr><td>Flexibility</td><td>Can be used or adapted for purposes beyond those originally designed</td><td>Loose coupling, abstractions over concrete dependencies, configuration over code</td></tr><tr><td>Inspectability</td><td>Internals and state can be examined at runtime</td><td>Health, diagnostic and metrics endpoints, admin views of state; protect them with authorization</td></tr><tr><td>Installability</td><td>Ease of installing (and uninstalling) in a target environment</td><td>Container images, Helm charts or installers, infrastructure as code; automated install tests on clean environments</td></tr><tr><td>Integrity</td><td>Data and system are protected from unauthorized or accidental modification</td><td>Database constraints and transactions, checksums/hashes, digital signatures, authorization on writes; integrity checks in pipelines</td></tr><tr><td>Interactivity</td><td>Responds to user input in an engaging, two-way manner</td><td>Async and optimistic UI updates, real-time channels (WebSockets/SignalR); latency budgets for interactions</td></tr><tr><td>Interchangeability</td><td>Components can be swapped for equivalents without affecting the rest</td><td>Program to interfaces, dependency injection, adapters around vendors; the same contract test suite runs against each implementation</td></tr><tr><td>Interoperability</td><td>Exchanges and uses information with other systems through shared standards</td><td>Open standards (HTTP, JSON, OpenAPI, AsyncAPI), canonical data models, anti-corruption layers; conformance tests</td></tr><tr><td>Intuitiveness</td><td>Can be understood and used without instruction</td><td>User-centered design and consistent interaction patterns; usability testing with first-time users</td></tr><tr><td>Learnability</td><td>Ease with which new users learn to use the system</td><td>Onboarding flows, contextual help, progressive disclosure; track time-to-first-task</td></tr><tr><td>Localizability</td><td>Can be adapted to languages, regions and cultures</td><td>Externalized strings (resource files), Unicode throughout, culture-aware formatting; pseudo-localization tests</td></tr><tr><td>Maintainability</td><td>Ease of locating and making changes, fixes and improvements</td><td>Modularity, low coupling and high cohesion, coding standards, automated tests; static analysis gates on complexity and duplication</td></tr><tr><td>Manageability</td><td>Ease of monitoring, controlling and operating the system in production</td><td>Centralized monitoring and configuration management, automation via APIs and IaC; operational dashboards</td></tr><tr><td>Mobility</td><td>Usable, or able to move, across devices, locations and networks</td><td>Responsive design, offline-first sync, token-based stateless sessions; test across devices and network conditions</td></tr><tr><td>Modifiability</td><td>Ease and low cost of making a change</td><td>Encapsulate volatile parts, separation of concerns, defer binding (DI, configuration); measure change lead time</td></tr><tr><td>Modularity</td><td>Built from independent, cohesive components with low coupling</td><td>Hard module boundaries (separate assemblies, internal visibility) and dependency rules; architecture tests (<a href="https://github.com/BenMorris/NetArchTest" target="_blank" rel="noopener noreferrer">NetArchTest</a>, <a href="https://github.com/TNG/ArchUnitNET" target="_blank" rel="noopener noreferrer">ArchUnitNET</a>)</td></tr><tr><td>Observability</td><td>Internal state can be understood from external outputs (logs, metrics, traces)</td><td>Structured logs, metrics and distributed traces via OpenTelemetry with correlation IDs; <a href="https://en.wikipedia.org/wiki/Service-level_objective" target="_blank" rel="noopener noreferrer">SLO</a> dashboards and alerts</td></tr><tr><td>Operability</td><td>Ease of keeping the system running in production</td><td>Runbooks, automation, health checks, graceful shutdown, sensible defaults; operational readiness reviews</td></tr><tr><td>Orthogonality</td><td>Features and components are independent; changing one doesn't affect others</td><td>Single responsibility, no hidden shared state, narrow interfaces; architecture tests forbid cross-module dependencies</td></tr><tr><td>Portability</td><td>Can be moved to a different platform or environment with little effort</td><td>Containerization, abstractions over platform services, no vendor-specific APIs in the core; build and test on multiple targets</td></tr><tr><td>Precision</td><td>Results are consistent and fine-grained when repeated</td><td>Appropriate numeric types and scale, consistent rounding rules; repeatability tests</td></tr><tr><td>Predictability</td><td>Behavior and performance are consistent and can be anticipated</td><td>Capacity planning, rate limiting, back-pressure, bounded queues; performance regression tests and <a href="https://redis.io/blog/p99-latency/" target="_blank" rel="noopener noreferrer">p99 tracking</a></td></tr><tr><td>Process capabilities</td><td>Ability of the build and delivery process to produce output consistently within specification</td><td>Standardized CI/CD, reproducible builds, quality gates; track process metrics (<a href="https://dora.dev/guides/dora-metrics/" target="_blank" rel="noopener noreferrer">DORA</a>, defect escape rate)</td></tr><tr><td>Proactivity</td><td>Anticipates needs or problems and acts before being asked</td><td>Anomaly detection and predictive alerting, scheduled self-checks, event-driven automation</td></tr><tr><td>Producibility</td><td>Can be produced (built, manufactured) efficiently and at scale</td><td>Templates and scaffolding, automated build and provisioning (IaC), a standardized platform</td></tr><tr><td>Provability</td><td>Correctness can be formally proven</td><td>Formal specifications (<a href="https://lamport.azurewebsites.net/tla/tla.html" target="_blank" rel="noopener noreferrer">TLA+</a>), model checking, design by contract, strong type systems</td></tr><tr><td>Recoverability</td><td>Restores data and service after a failure or disaster</td><td>Automated backups, point-in-time restore, defined <a href="https://www.rubrik.com/insights/rto-rpo-whats-the-difference" target="_blank" rel="noopener noreferrer">RPO/RTO</a>, DR runbooks; regular restore and failover drills</td></tr><tr><td>Redundancy</td><td>Duplicate components remove single points of failure</td><td>N+1 instances, multi-AZ or multi-region deployment, replicated data stores; architecture reviews check for single points of failure</td></tr><tr><td>Relevance</td><td>Outputs are pertinent to the user's need</td><td>User research, personalization and usage analytics; A/B testing</td></tr><tr><td>Reliability</td><td>Performs its function correctly and consistently over time</td><td>Fault-tolerance tactics, input validation, thorough automated testing; <a href="https://en.wikipedia.org/wiki/Service-level_objective" target="_blank" rel="noopener noreferrer">SLOs</a> and <a href="https://en.wikipedia.org/wiki/Mean_time_between_failures" target="_blank" rel="noopener noreferrer">MTBF</a> tracking</td></tr><tr><td>Repairability</td><td>Ease and speed of restoring a failed system to working order</td><td>Replaceable modular components, automated rollback, good diagnostics; measure <a href="https://en.wikipedia.org/wiki/Mean_time_to_repair" target="_blank" rel="noopener noreferrer">MTTR</a></td></tr><tr><td>Repeatability</td><td>Same procedure under the same conditions yields the same result</td><td>Idempotent operations, IaC and scripted procedures, pinned dependency versions</td></tr><tr><td>Reproducibility</td><td>Results can be reproduced by others or in other environments</td><td>Deterministic builds, lock files, versioned containers, environments and data</td></tr><tr><td>Resilience</td><td>Withstands and recovers quickly from failures, attacks and load spikes</td><td>Timeouts, retries, circuit breakers, bulkheads, rate limiting, autoscaling; chaos engineering and game days</td></tr><tr><td>Responsiveness</td><td>Reacts to user input or requests quickly</td><td>Keep heavy work off the request path (async/queues), caching, CDN; latency <a href="https://en.wikipedia.org/wiki/Service-level_objective" target="_blank" rel="noopener noreferrer">SLOs</a> at <a href="https://redis.io/blog/p99-latency/" target="_blank" rel="noopener noreferrer">p95/p99</a></td></tr><tr><td>Reusability</td><td>Components can be used in other systems or contexts</td><td>Versioned shared packages, well-defined APIs, inner-source; avoid reuse that couples unrelated components</td></tr><tr><td>Robustness</td><td>Handles invalid input and unexpected conditions without failing</td><td>Validate and sanitize all input at boundaries, defensive coding, timeouts; fuzz and negative testing</td></tr><tr><td>Safety</td><td>Does not cause harm to people, property or the environment</td><td>Hazard analysis (<a href="https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis" target="_blank" rel="noopener noreferrer">FMEA</a>, <a href="https://en.wikipedia.org/wiki/Fault_tree_analysis" target="_blank" rel="noopener noreferrer">FTA</a>), fail-safe defaults, interlocks; follow safety standards (<a href="https://en.wikipedia.org/wiki/IEC_61508" target="_blank" rel="noopener noreferrer">IEC 61508</a>, <a href="https://en.wikipedia.org/wiki/ISO_26262" target="_blank" rel="noopener noreferrer">ISO 26262</a>)</td></tr><tr><td>Scalability</td><td>Keeps acceptable performance as load grows by adding resources</td><td>Stateless services, horizontal scaling, partitioning/sharding, caching, async messaging; load and stress tests as fitness functions</td></tr><tr><td>Seamlessness</td><td>Transitions between components, devices or services are invisible to users</td><td>Single sign-on, shared session state, consistent UX across channels; end-to-end journey tests</td></tr><tr><td>Self-sustainability</td><td>Keeps itself running without outside intervention</td><td>Self-healing via orchestrator restarts and reconciliation, autoscaling, automated certificate and secret rotation</td></tr><tr><td>Serviceability (supportability)</td><td>Ease of supporting, diagnosing and servicing the system in the field</td><td>Diagnostic endpoints, centralized logging, version reporting, support tooling and runbooks</td></tr><tr><td>Securability</td><td>Can be made and kept secure; a composite (see Common subsets)</td><td>Defense in depth, secure-by-default configuration, threat modeling; <a href="https://en.wikipedia.org/wiki/Static_application_security_testing" target="_blank" rel="noopener noreferrer">SAST</a>, <a href="https://en.wikipedia.org/wiki/Dynamic_application_security_testing" target="_blank" rel="noopener noreferrer">DAST</a> and dependency scanning in CI</td></tr><tr><td>Simplicity</td><td>Avoids unnecessary complexity</td><td><a href="https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it" target="_blank" rel="noopener noreferrer">YAGNI</a>, fewest moving parts, proven technology; complexity metrics and design reviews</td></tr><tr><td>Stability</td><td>Behaves consistently and doesn't crash or change unexpectedly</td><td>Pinned dependencies, backward-compatible changes, stable APIs, resource limits; soak tests</td></tr><tr><td>Standards compliance</td><td>Conforms to relevant industry, legal and technical standards</td><td>Map controls to the standard (<a href="https://en.wikipedia.org/wiki/System_and_organization_controls" target="_blank" rel="noopener noreferrer">SOC 2</a>, <a href="https://en.wikipedia.org/wiki/Payment_Card_Industry_Data_Security_Standard" target="_blank" rel="noopener noreferrer">PCI DSS</a>, <a href="https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act" target="_blank" rel="noopener noreferrer">HIPAA</a>, <a href="https://en.wikipedia.org/wiki/General_Data_Protection_Regulation" target="_blank" rel="noopener noreferrer">GDPR</a>); policy-as-code, compliance scans and audits</td></tr><tr><td>Survivability</td><td>Continues to fulfil its mission during attacks, failures or accidents</td><td>Geo-redundancy, isolation of critical functions, degraded operating modes, incident response plans</td></tr><tr><td>Sustainability</td><td>Can be maintained and operated long-term, economically and environmentally</td><td>Efficient resource use and carbon-aware scheduling; maintainable code and documented knowledge</td></tr><tr><td>Tailorability</td><td>Can be adapted to specific users' or organizations' needs</td><td>Configuration, extension points and per-tenant or per-organization settings</td></tr><tr><td>Testability</td><td>Ease and completeness of testing; behavior can be controlled and observed</td><td>Dependency injection and seams, controllable time and randomness, isolated test environments; coverage and mutation testing</td></tr><tr><td>Timeliness</td><td>Produces results within required time constraints</td><td>Deadlines and timeouts, priority queues, real-time scheduling; SLA monitoring</td></tr><tr><td>Traceability</td><td>Requirements, code, tests and changes can be linked to each other</td><td>Link requirements, work items, commits and tests by ID; ADRs and a traceability matrix</td></tr><tr><td>Transparency</td><td>Inner workings (or distribution) are visible, or hidden, as appropriate to users</td><td>Service discovery and proxies for location/distribution transparency; explainability and disclosure where users need visibility</td></tr><tr><td>Ubiquity</td><td>Available everywhere and anytime it's needed</td><td>Multi-region deployment, CDN, multi-channel clients, offline support</td></tr><tr><td>Understandability</td><td>Ease of comprehending the design, code and behavior</td><td>Clear naming, one consistent architecture style, C4 diagrams and ADRs; code review for clarity</td></tr><tr><td>Upgradability</td><td>Can move to new versions without disruption or data loss</td><td>Versioned schemas and migrations, expand-contract changes, rolling or blue-green upgrades, backward compatibility</td></tr><tr><td>Usability</td><td>Effective, efficient and satisfying for users to use</td><td>User-centered design and a design system; usability testing, SUS scores and product analytics</td></tr><tr><td>Vulnerability</td><td>Degree of exposure to attack or failure (an attribute to minimize)</td><td>Minimize: reduce attack surface, least privilege, patch management, dependency scanning, penetration testing</td></tr></tbody></table>
+<p>Many of these attributes also apply to data quality.</p>
+<h2 id="common-subsets">Common subsets</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Attributes</th><th>Context</th></tr></thead><tbody><tr><td>RASUI</td><td>Reliability, availability, serviceability, usability, installability</td><td>General system quality</td></tr><tr><td>FURPS</td><td>Functionality, usability, reliability, performance, supportability</td><td>Classifying software requirements</td></tr><tr><td>Agility</td><td>Debuggability, extensibility, portability, scalability, securability, testability, understandability</td><td>Seven architecturally sensitive attributes of working software</td></tr><tr><td>RASR</td><td>Reliability, availability, scalability, recoverability</td><td>Databases</td></tr><tr><td>ACID</td><td>Atomicity, consistency, isolation (sometimes integrity), durability</td><td>Database transactions</td></tr><tr><td>RAMS</td><td>Reliability, availability, maintainability, safety</td><td>Safety-critical systems</td></tr><tr><td>Dependability</td><td>Availability, reliability, safety, integrity, maintainability</td><td>Aggregate attribute</td></tr><tr><td>Integrity</td><td>Security, survivability</td><td>Integrity depends on these</td></tr><tr><td>Security (CIA)</td><td>Confidentiality, integrity, availability</td><td>Often treated together with dependability</td></tr></tbody></table>
+<h2 id="details">Details</h2>
+<ul>
+<li>Quality attributes are realized non-functional requirements used to evaluate a system, and are usually architecturally significant requirements.</li>
+<li>In software architecture they're called architecture characteristics; the architect matches them to business and user requirements.</li>
+<li>Synchronous communication between components entangles them, so they must share the same characteristics (see <a>Architectural Quantum</a>).</li>
+</ul>
+<h2 id="gotchas">Gotchas</h2>
+<ul>
+<li>Don't pick from this list exhaustively: keep the driving characteristics to about seven (<a>Architecture Characteristics</a>).</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a>Architecture Characteristics</a></li>
+<li><a>Composite Architecture Characteristics</a></li>
+<li><a>Architectural Quantum</a></li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Wikipedia, <a href="https://en.wikipedia.org/wiki/List_of_system_quality_attributes" target="_blank" rel="noopener noreferrer">List of system quality attributes</a></li>
+</ul></div></article></div></div></div></div><!--]--></main><footer class="v-footer v-theme--scottLight d-flex flex-column align-center justify-center footer" style="bottom:0px;z-index:1004;transform:translateY(0px);position:fixed;left:0px;width:calc(100% - 0px - 0px);"><div class="d-flex flex-wrap justify-center footerlinks"><a href="https://www.linkedin.com/in/scott-vercuski/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Vercuski" target="_blank" rel="noopener">GitHub</a><a href="/contact/" class="">Contact</a><a href="/privacy/" class="">Privacy</a></div><span class="text-body-2">© 2026. Created by Scott Vercuski</span></footer><!--]--><!--]--></div></div></div>
+
+
+
+</body></html>
