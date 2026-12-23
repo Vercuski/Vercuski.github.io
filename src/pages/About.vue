@@ -12,12 +12,6 @@
       </span>
     </v-row>
     <br/><br/>
-    <v-row class="align-center justify-center">
-      <v-avatar size="160" class="elevation-3">
-        <v-img :src="profilePhoto" alt="Portrait of Scott Vercuski" cover />
-      </v-avatar>
-    </v-row>
-    <br/><br/>
     <v-row justify="center">
       <v-col cols="12" md="6" class="px-6">
         <h2 class="text-body-1 text-center" style="font-weight: bold">Who Am I?</h2>
@@ -85,7 +79,6 @@
 
 <script lang="ts" setup>
 import { usePageMeta } from '../composables/usePageMeta'
-import profilePhoto from '../assets/icons/Me.jpg'
 
 // About page: career background on the left, hobbies and interests on the right.
 
